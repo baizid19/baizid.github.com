@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Md. Baizid Molla – Industrial Engineer specializing in Production Planning, IE, Data Analytics, ERP Systems, and Manufacturing Optimization.">
+<meta name="keywords" content="Industrial Engineer, Production Planning, IE, ERP, Manufacturing, Bangladesh, Baizid Molla">
+<title>Md. Baizid Molla | IE & Production Planning Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  :root {
+    --navy: #0a1628;
+    --navy-mid: #112240;
+    --navy-light: #1a3355;
+    --accent: #1e6eb5;
+    --accent-bright: #2e9cde;
+    --gold: #e8a020;
+    --white: #ffffff;
+    --off-white: #f4f7fb;
+    --gray-light: #e8edf5;
+    --gray-mid: #8895aa;
+    --text-dark: #0d1b2e;
+    --text-mid: #3d5068;
+    --shadow-sm: 0 2px 12px rgba(10,22,40,0.08);
+    --shadow-md: 0 6px 28px rgba(10,22,40,0.13);
+    --shadow-lg: 0 16px 56px rgba(10,22,40,0.18);
+    --radius: 10px;
+    --radius-lg: 16px;
+    --transition: 0.3s cubic-bezier(.4,0,.2,1);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text-dark);
+    background: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── SCROLLBAR ── */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--off-white); }
+  ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(10,22,40,0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(30,110,181,0.2);
+    padding: 0 5%;
+    height: 64px;
+    display: flex; align-items: center; justify-content: space-between;
+    transition: var(--transition);
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: 0.01em;
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 0.2rem; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.78);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.4rem 0.75rem;
+    border-radius: 6px;
+    transition: var(--transition);
+  }
+  .nav-links a:hover { color: var(--white); background: rgba(46,156,222,0.15); }
+  .hamburger {
+    display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px;
+  }
+  .hamburger span {
+    width: 24px; height: 2px; background: var(--white); border-radius: 2px;
+    transition: var(--transition);
+  }
+
+  /* ── HERO ── */
+  #home {
+    min-height: 100vh;
+    background: var(--navy);
+    position: relative;
+    display: flex; align-items: center;
+    overflow: hidden;
+    padding: 80px 5% 0;
+  }
+  .hero-pattern {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(30,110,181,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(30,110,181,0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .hero-glow {
+    position: absolute; top: -200px; right: -200px;
+    width: 700px; height: 700px;
+    background: radial-gradient(circle, rgba(30,110,181,0.22) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .hero-glow2 {
+    position: absolute; bottom: -250px; left: -150px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(232,160,32,0.1) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1200px; margin: 0 auto; width: 100%;
+    display: grid; grid-template-columns: 1fr 420px;
+    gap: 4rem; align-items: center;
+    position: relative; z-index: 2;
+    padding-bottom: 80px;
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(46,156,222,0.12);
+    border: 1px solid rgba(46,156,222,0.3);
+    border-radius: 100px;
+    color: var(--accent-bright);
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 6px 16px; margin-bottom: 1.5rem;
+  }
+  .hero-tag::before {
+    content: ''; width: 7px; height: 7px;
+    background: var(--accent-bright); border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%,100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.4); }
+  }
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    font-weight: 800; color: var(--white);
+    line-height: 1.15; margin-bottom: 0.3rem;
+  }
+  .hero-title .accent { color: var(--gold); }
+  .hero-sub {
+    font-size: 1.1rem; color: rgba(255,255,255,0.62);
+    font-weight: 300; margin-bottom: 1rem;
+    letter-spacing: 0.02em;
+  }
+  .hero-desc {
+    font-size: 1.02rem; color: rgba(255,255,255,0.72);
+    line-height: 1.8; max-width: 520px; margin-bottom: 2.5rem;
+  }
+  .hero-tagline {
+    font-size: 0.88rem; font-style: italic;
+    color: var(--gold); opacity: 0.9;
+    margin-bottom: 2rem; font-weight: 400;
+  }
+  .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 24px; border-radius: var(--radius);
+    font-size: 0.88rem; font-weight: 600;
+    text-decoration: none; cursor: pointer;
+    transition: var(--transition); border: none;
+    letter-spacing: 0.02em;
+  }
+  .btn-primary {
+    background: var(--accent); color: var(--white);
+    box-shadow: 0 4px 20px rgba(30,110,181,0.4);
+  }
+  .btn-primary:hover { background: var(--accent-bright); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(30,110,181,0.5); }
+  .btn-outline {
+    background: transparent; color: var(--white);
+    border: 1.5px solid rgba(255,255,255,0.3);
+  }
+  .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.07); transform: translateY(-2px); }
+  .btn-gold {
+    background: var(--gold); color: var(--navy);
+    box-shadow: 0 4px 20px rgba(232,160,32,0.35);
+  }
+  .btn-gold:hover { background: #f0b030; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(232,160,32,0.45); }
+  .hero-social { display: flex; gap: 0.75rem; margin-top: 1.5rem; }
+  .hero-social a {
+    width: 40px; height: 40px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.7); font-size: 1rem;
+    text-decoration: none; transition: var(--transition);
+  }
+  .hero-social a:hover { background: var(--accent); border-color: var(--accent); color: var(--white); transform: translateY(-3px); }
+  .hero-photo-wrap {
+    display: flex; justify-content: center; align-items: center;
+  }
+  .photo-frame {
+    position: relative; width: 320px; height: 380px;
+  }
+  .photo-frame::before {
+    content: '';
+    position: absolute; top: -12px; left: -12px; right: 12px; bottom: 12px;
+    border: 2px solid rgba(30,110,181,0.4);
+    border-radius: var(--radius-lg); z-index: 0;
+  }
+  .photo-frame::after {
+    content: '';
+    position: absolute; top: 12px; left: 12px; right: -12px; bottom: -12px;
+    background: rgba(232,160,32,0.12);
+    border-radius: var(--radius-lg); z-index: 0;
+  }
+  .photo-inner {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, var(--navy-light) 0%, var(--accent) 100%);
+    border-radius: var(--radius-lg);
+    position: relative; z-index: 1;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .photo-initials {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem; font-weight: 800;
+    color: rgba(255,255,255,0.2);
+    line-height: 1;
+  }
+  .photo-note {
+    font-size: 0.75rem; color: rgba(255,255,255,0.5);
+    margin-top: 0.5rem; text-align: center; padding: 0 1rem;
+  }
+  .photo-badge {
+    position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%);
+    background: rgba(10,22,40,0.85);
+    border: 1px solid rgba(30,110,181,0.4);
+    border-radius: 8px; padding: 10px 18px; white-space: nowrap;
+  }
+  .photo-badge .badge-role { color: var(--white); font-size: 0.82rem; font-weight: 600; }
+  .photo-badge .badge-company { color: var(--gold); font-size: 0.75rem; }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--navy-mid);
+    border-top: 1px solid rgba(30,110,181,0.25);
+    padding: 2rem 5%;
+  }
+  .stats-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 1rem; text-align: center;
+  }
+  .stat-item { padding: 1rem; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem; font-weight: 700;
+    color: var(--accent-bright); line-height: 1;
+    display: block; margin-bottom: 0.3rem;
+  }
+  .stat-label { color: rgba(255,255,255,0.55); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; }
+
+  /* ── SECTION TEMPLATE ── */
+  section { padding: 90px 5%; }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+  .section-head { text-align: center; margin-bottom: 3.5rem; }
+  .section-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 0.6rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight: 800; color: var(--text-dark); line-height: 1.2;
+    margin-bottom: 0.8rem;
+  }
+  .section-line {
+    width: 52px; height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--gold));
+    margin: 0 auto; border-radius: 2px;
+  }
+  .section-desc {
+    margin-top: 1rem; color: var(--text-mid);
+    font-size: 1rem; max-width: 580px; margin-left: auto; margin-right: auto;
+  }
+
+  /* ── ABOUT ── */
+  #about { background: var(--off-white); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center;
+  }
+  .about-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem; font-weight: 700;
+    color: var(--text-dark); margin-bottom: 1rem;
+  }
+  .about-text p {
+    color: var(--text-mid); font-size: 0.97rem;
+    line-height: 1.85; margin-bottom: 1rem;
+  }
+  .about-highlights {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 1.5rem;
+  }
+  .highlight-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    background: var(--white); border-radius: var(--radius);
+    padding: 12px 14px; border: 1px solid var(--gray-light);
+    font-size: 0.85rem; color: var(--text-mid);
+    transition: var(--transition);
+  }
+  .highlight-item:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+  .highlight-item i { color: var(--accent); font-size: 1rem; margin-top: 1px; flex-shrink: 0; }
+  .about-cards { display: flex; flex-direction: column; gap: 1rem; }
+  .edu-card {
+    background: var(--white); border-radius: var(--radius-lg);
+    border: 1px solid var(--gray-light);
+    padding: 1.25rem 1.5rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+  }
+  .edu-card:hover { box-shadow: var(--shadow-md); border-color: rgba(30,110,181,0.3); }
+  .edu-badge {
+    display: inline-block;
+    background: rgba(30,110,181,0.08); color: var(--accent);
+    font-size: 0.72rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    padding: 3px 10px; border-radius: 100px; margin-bottom: 0.5rem;
+  }
+  .edu-degree { font-weight: 600; font-size: 0.95rem; color: var(--text-dark); }
+  .edu-school { color: var(--text-mid); font-size: 0.85rem; margin-top: 2px; }
+  .edu-meta { color: var(--gray-mid); font-size: 0.8rem; margin-top: 4px; }
+  .edu-cgpa {
+    display: inline-block;
+    background: rgba(232,160,32,0.12); color: #c07800;
+    font-size: 0.78rem; font-weight: 700; padding: 3px 10px;
+    border-radius: 100px; margin-top: 6px;
+  }
+
+  /* ── EXPERIENCE ── */
+  #experience { background: var(--white); }
+  .timeline { position: relative; padding-left: 40px; }
+  .timeline::before {
+    content: ''; position: absolute;
+    left: 15px; top: 0; bottom: 0; width: 2px;
+    background: linear-gradient(to bottom, var(--accent), var(--gold));
+  }
+  .timeline-item { position: relative; margin-bottom: 2.5rem; }
+  .timeline-dot {
+    position: absolute; left: -33px; top: 22px;
+    width: 16px; height: 16px; border-radius: 50%;
+    background: var(--white); border: 3px solid var(--accent);
+    box-shadow: 0 0 0 4px rgba(30,110,181,0.12);
+  }
+  .exp-card {
+    background: var(--off-white); border-radius: var(--radius-lg);
+    border: 1px solid var(--gray-light);
+    padding: 1.75rem 2rem;
+    transition: var(--transition);
+  }
+  .exp-card:hover { box-shadow: var(--shadow-md); border-color: rgba(30,110,181,0.25); transform: translateX(4px); }
+  .exp-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+  .exp-title-wrap {}
+  .exp-role { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--text-dark); }
+  .exp-company { color: var(--accent); font-size: 0.9rem; font-weight: 600; margin-top: 2px; }
+  .exp-period {
+    background: var(--navy); color: var(--white);
+    font-size: 0.75rem; font-weight: 600;
+    padding: 5px 12px; border-radius: 100px;
+    white-space: nowrap; flex-shrink: 0;
+  }
+  .exp-current { background: var(--accent); }
+  .exp-location { color: var(--gray-mid); font-size: 0.8rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 5px; }
+  .exp-points { list-style: none; }
+  .exp-points li {
+    position: relative; padding-left: 1.4rem;
+    color: var(--text-mid); font-size: 0.9rem; line-height: 1.7;
+    margin-bottom: 0.4rem;
+  }
+  .exp-points li::before {
+    content: '▸'; position: absolute; left: 0;
+    color: var(--gold); font-size: 0.75rem; top: 3px;
+  }
+  .exp-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+  .exp-tag {
+    background: rgba(30,110,181,0.08); color: var(--accent);
+    font-size: 0.75rem; font-weight: 600;
+    padding: 4px 12px; border-radius: 100px;
+    border: 1px solid rgba(30,110,181,0.2);
+  }
+
+  /* ── SKILLS ── */
+  #skills { background: var(--off-white); }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+  .skill-category {
+    background: var(--white); border-radius: var(--radius-lg);
+    border: 1px solid var(--gray-light);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+  }
+  .skill-category:hover { box-shadow: var(--shadow-md); border-color: rgba(30,110,181,0.3); }
+  .skill-cat-title {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 700; font-size: 0.9rem;
+    color: var(--text-dark); margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem; border-bottom: 1px solid var(--gray-light);
+  }
+  .skill-cat-icon {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: rgba(30,110,181,0.1);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--accent); font-size: 1rem; flex-shrink: 0;
+  }
+  .skill-item { margin-bottom: 0.9rem; }
+  .skill-item:last-child { margin-bottom: 0; }
+  .skill-row { display: flex; justify-content: space-between; margin-bottom: 5px; }
+  .skill-name { font-size: 0.85rem; color: var(--text-mid); font-weight: 500; }
+  .skill-pct { font-size: 0.78rem; font-weight: 700; color: var(--accent); }
+  .skill-bar-bg {
+    height: 6px; background: var(--gray-light); border-radius: 3px; overflow: hidden;
+  }
+  .skill-bar-fill {
+    height: 100%; border-radius: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-bright));
+    width: 0;
+    transition: width 1.2s cubic-bezier(.4,0,.2,1);
+  }
+
+  /* ── PROJECTS ── */
+  #projects { background: var(--white); }
+  .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.75rem; }
+  .project-card {
+    background: var(--off-white); border-radius: var(--radius-lg);
+    border: 1px solid var(--gray-light);
+    overflow: hidden; transition: var(--transition);
+    display: flex; flex-direction: column;
+  }
+  .project-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-6px); border-color: rgba(30,110,181,0.2); }
+  .project-visual {
+    height: 160px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3.5rem; position: relative; overflow: hidden;
+  }
+  .pv1 { background: linear-gradient(135deg, #0a1628 0%, #1e6eb5 100%); }
+  .pv2 { background: linear-gradient(135deg, #0d2340 0%, #1a7050 100%); }
+  .pv3 { background: linear-gradient(135deg, #1a0d40 0%, #5a35b5 100%); }
+  .pv4 { background: linear-gradient(135deg, #2d1a08 0%, #c07800 100%); }
+  .project-visual-bg {
+    position: absolute; inset: 0; opacity: 0.07;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.3) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.3) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .project-visual-icon { position: relative; z-index: 1; }
+  .project-body { padding: 1.25rem 1.5rem; flex: 1; display: flex; flex-direction: column; }
+  .project-name { font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 700; color: var(--text-dark); margin-bottom: 0.5rem; }
+  .project-desc { color: var(--text-mid); font-size: 0.87rem; line-height: 1.7; margin-bottom: 1rem; flex: 1; }
+  .project-tech { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+  .tech-tag {
+    background: rgba(30,110,181,0.08); color: var(--accent);
+    font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.05em; padding: 3px 10px; border-radius: 100px;
+  }
+  .project-outcome {
+    background: rgba(46,156,222,0.07); border-left: 3px solid var(--accent);
+    padding: 8px 12px; border-radius: 0 6px 6px 0;
+    font-size: 0.82rem; color: var(--text-mid);
+  }
+  .project-outcome strong { color: var(--accent); }
+
+  /* ── RESEARCH ── */
+  #research { background: var(--navy); }
+  #research .section-title { color: var(--white); }
+  #research .section-desc { color: rgba(255,255,255,0.55); }
+  #research .section-eyebrow { color: var(--gold); }
+  .research-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.5rem; }
+  .research-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    transition: var(--transition);
+  }
+  .research-card:hover { background: rgba(255,255,255,0.09); border-color: rgba(46,156,222,0.4); transform: translateY(-4px); }
+  .research-type {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(46,156,222,0.15); color: var(--accent-bright);
+    font-size: 0.72rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    padding: 4px 12px; border-radius: 100px; margin-bottom: 0.75rem;
+  }
+  .research-title { color: var(--white); font-weight: 600; font-size: 0.97rem; line-height: 1.6; margin-bottom: 0.6rem; }
+  .research-journal { color: rgba(255,255,255,0.45); font-size: 0.82rem; font-style: italic; }
+  .research-desc { color: rgba(255,255,255,0.6); font-size: 0.87rem; line-height: 1.7; margin-top: 0.75rem; }
+  .research-supervisor { color: rgba(255,255,255,0.45); font-size: 0.78rem; margin-top: 0.75rem; }
+
+  /* ── CERTIFICATIONS ── */
+  #certifications { background: var(--off-white); }
+  .certs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
+  .cert-card {
+    background: var(--white); border-radius: var(--radius-lg);
+    border: 1px solid var(--gray-light);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    display: flex; align-items: flex-start; gap: 1rem;
+  }
+  .cert-card:hover { box-shadow: var(--shadow-md); border-color: rgba(30,110,181,0.3); transform: translateY(-3px); }
+  .cert-icon {
+    width: 50px; height: 50px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem; flex-shrink: 0;
+  }
+  .ci-blue { background: rgba(30,110,181,0.1); color: var(--accent); }
+  .ci-green { background: rgba(16,120,68,0.1); color: #107844; }
+  .ci-orange { background: rgba(232,120,0,0.1); color: #c07000; }
+  .ci-purple { background: rgba(100,60,180,0.1); color: #643cb4; }
+  .cert-body {}
+  .cert-name { font-weight: 700; font-size: 0.92rem; color: var(--text-dark); line-height: 1.4; }
+  .cert-org { color: var(--accent); font-size: 0.8rem; font-weight: 600; margin-top: 3px; }
+  .cert-desc { color: var(--text-mid); font-size: 0.8rem; margin-top: 6px; line-height: 1.55; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--white); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+  .contact-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem; font-weight: 700;
+    color: var(--text-dark); margin-bottom: 0.75rem;
+  }
+  .contact-info p { color: var(--text-mid); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  .contact-links { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+  .contact-links li a {
+    display: flex; align-items: center; gap: 12px;
+    text-decoration: none; color: var(--text-mid);
+    font-size: 0.9rem; padding: 12px 16px;
+    border-radius: var(--radius); border: 1px solid var(--gray-light);
+    transition: var(--transition);
+  }
+  .contact-links li a:hover { color: var(--accent); border-color: var(--accent); background: rgba(30,110,181,0.04); }
+  .contact-links li a i { color: var(--accent); font-size: 1.1rem; width: 20px; text-align: center; }
+  .contact-form { }
+  .form-group { margin-bottom: 1rem; }
+  .form-group label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-dark); margin-bottom: 5px; }
+  .form-group input,
+  .form-group textarea {
+    width: 100%; padding: 11px 14px;
+    border: 1.5px solid var(--gray-light);
+    border-radius: var(--radius); background: var(--off-white);
+    color: var(--text-dark); font-family: inherit; font-size: 0.9rem;
+    outline: none; transition: var(--transition); resize: vertical;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus { border-color: var(--accent); background: var(--white); box-shadow: 0 0 0 3px rgba(30,110,181,0.1); }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-submit-btn {
+    width: 100%; padding: 13px;
+    background: var(--accent); color: var(--white);
+    border: none; border-radius: var(--radius);
+    font-family: inherit; font-size: 0.9rem; font-weight: 700;
+    cursor: pointer; transition: var(--transition);
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+  }
+  .form-submit-btn:hover { background: var(--accent-bright); box-shadow: 0 6px 20px rgba(30,110,181,0.4); }
+  .form-note { color: var(--gray-mid); font-size: 0.78rem; text-align: center; margin-top: 0.6rem; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    padding: 2.5rem 5%;
+    text-align: center;
+  }
+  .footer-inner { max-width: 1200px; margin: 0 auto; }
+  .footer-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem; font-weight: 700; color: var(--white);
+    margin-bottom: 0.25rem;
+  }
+  .footer-role { color: rgba(255,255,255,0.4); font-size: 0.82rem; margin-bottom: 1.25rem; }
+  .footer-socials { display: flex; justify-content: center; gap: 0.75rem; margin-bottom: 1.25rem; }
+  .footer-socials a {
+    width: 36px; height: 36px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.5); font-size: 0.9rem;
+    text-decoration: none; transition: var(--transition);
+  }
+  .footer-socials a:hover { background: var(--accent); border-color: var(--accent); color: var(--white); }
+  .footer-divider { border: none; border-top: 1px solid rgba(255,255,255,0.08); margin: 1rem 0; }
+  .footer-copy { color: rgba(255,255,255,0.3); font-size: 0.78rem; }
+
+  /* ── BACK TO TOP ── */
+  .back-top {
+    position: fixed; bottom: 24px; right: 24px; z-index: 999;
+    width: 44px; height: 44px; border-radius: 10px;
+    background: var(--accent); color: var(--white);
+    border: none; cursor: pointer; font-size: 1rem;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 16px rgba(30,110,181,0.4);
+    opacity: 0; pointer-events: none;
+    transition: var(--transition);
+  }
+  .back-top.visible { opacity: 1; pointer-events: auto; }
+  .back-top:hover { background: var(--accent-bright); transform: translateY(-3px); }
+
+  /* ── FADE-IN ANIMATION ── */
+  .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── MOBILE NAV ── */
+  .mobile-menu {
+    display: none; position: fixed; inset: 0; z-index: 999;
+    background: rgba(10,22,40,0.98);
+    flex-direction: column; align-items: center; justify-content: center; gap: 1rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    color: var(--white); text-decoration: none; font-size: 1.25rem;
+    font-weight: 600; padding: 0.75rem 2rem;
+    border-radius: var(--radius); transition: var(--transition);
+  }
+  .mobile-menu a:hover { color: var(--accent-bright); }
+  .mobile-close {
+    position: absolute; top: 20px; right: 24px;
+    background: none; border: none; color: var(--white);
+    font-size: 1.5rem; cursor: pointer;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; text-align: center; }
+    .hero-photo-wrap { order: -1; }
+    .hero-btns { justify-content: center; }
+    .hero-social { justify-content: center; }
+    .about-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    nav .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-desc { margin-left: auto; margin-right: auto; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 60px 5%; }
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    .form-row { grid-template-columns: 1fr; }
+    .photo-frame { width: 260px; height: 310px; }
+    .timeline { padding-left: 28px; }
+    .exp-header { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="mainNav">
+  <a href="#home" class="nav-logo">Baizid<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose" aria-label="Close">&times;</button>
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#experience" onclick="closeMobile()">Experience</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#projects" onclick="closeMobile()">Projects</a>
+  <a href="#research" onclick="closeMobile()">Research</a>
+  <a href="#certifications" onclick="closeMobile()">Certifications</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ── HERO ── -->
+<section id="home">
+  <div class="hero-pattern"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-content fade-in">
+      <div class="hero-tag">Available for Opportunities</div>
+      <h1 class="hero-title">Md. Baizid<br><span class="accent">Molla</span></h1>
+      <p class="hero-sub">Asst. Manager (IE &amp; Planning) · Pran-RFL Group</p>
+      <p class="hero-desc">Industrial Engineer specializing in Production Planning, Industrial Engineering, Data Analytics, ERP Systems, and Manufacturing Optimization.</p>
+      <p class="hero-tagline">"Transforming Manufacturing Through Planning, Analytics &amp; Industrial Engineering"</p>
+      <div class="hero-btns">
+        <a href="https://drive.google.com/file/d/YOUR_CV_ID/view" class="btn btn-gold" target="_blank">
+          <i class="fas fa-download"></i> Download CV
+        </a>
+        <a href="#contact" class="btn btn-primary">
+          <i class="fas fa-envelope"></i> Contact Me
+        </a>
+        <a href="https://linkedin.com/in/baizid19/" class="btn btn-outline" target="_blank">
+          <i class="fab fa-linkedin-in"></i> LinkedIn
+        </a>
+        <a href="https://github.com/baizid19/" class="btn btn-outline" target="_blank">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
+      <div class="hero-social">
+        <a href="mailto:mdbaizid26@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+8801404800697" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        <a href="https://sites.google.com/view/baizid/" target="_blank" aria-label="Google Site"><i class="fas fa-globe"></i></a>
+        <a href="https://linkedin.com/in/baizid19/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/baizid19/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap fade-in" style="animation-delay:0.2s">
+      <div class="photo-frame">
+        <div class="photo-inner">
+          <div class="photo-initials">BM</div>
+          <p class="photo-note">Add your professional photo here</p>
+          <div class="photo-badge">
+            <div class="badge-role">Asst. Manager, IE &amp; Planning</div>
+            <div class="badge-company">Pran-RFL Group (WALKAR)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── STATS BAR ── -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <span class="stat-num" data-target="3">0</span>
+      <span class="stat-label">Years Experience</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="4">0</span>
+      <span class="stat-label">Industry Projects</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="2">0</span>
+      <span class="stat-label">Publications</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="4">0</span>
+      <span class="stat-label">Certifications</span>
+    </div>
+  </div>
+</div>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-head fade-in">
+      <span class="section-eyebrow">About Me</span>
+      <h2 class="section-title">Driven by Data & Industrial Precision</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text fade-in">
+        <h3>Industrial Engineer &amp; Planning Professional</h3>
+        <p>I am a dedicated Industrial &amp; Production Engineer with hands-on experience in both footwear manufacturing (WALKAR by Pran-RFL Group) and jute industries (AkijBashir Group). My work bridges the gap between operational data and strategic decisions.</p>
+        <p>My expertise spans production planning, Industrial Engineering (IE), ERP systems (Oracle), forecasting, Lean Six Sigma methodology, and advanced data analytics. I am passionate about leveraging AI and data-driven approaches to revolutionize manufacturing optimization.</p>
+        <p>Currently leading multi-site production planning at WALKAR, managing ERP processes, monitoring OEE/efficiency KPIs, and developing data dashboards that power management decisions.</p>
+        <div class="about-highlights">
+          <div class="highlight-item"><i class="fas fa-industry"></i> Manufacturing Expert</div>
+          <div class="highlight-item"><i class="fas fa-chart-line"></i> Data Analytics</div>
+          <div class="highlight-item"><i class="fas fa-cogs"></i> ERP Oracle</div>
+          <div class="highlight-item"><i class="fas fa-brain"></i> AI &amp; ML</div>
+          <div class="highlight-item"><i class="fas fa-project-diagram"></i> Lean Six Sigma</div>
+          <div class="highlight-item"><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</div>
+        </div>
+      </div>
+      <div class="about-cards fade-in">
+        <div class="edu-card">
+          <span class="edu-badge">Bachelor's Degree</span>
+          <div class="edu-degree">B.Sc. Industrial &amp; Production Engineering</div>
+          <div class="edu-school"><i class="fas fa-university" style="color:var(--accent);margin-right:5px"></i>Dhaka University of Engineering &amp; Technology (DUET)</div>
+          <div class="edu-meta">Gazipur, Bangladesh &nbsp;·&nbsp; March 2019 – July 2023</div>
+          <span class="edu-cgpa">CGPA: 3.29 / 4.00</span>
+        </div>
+        <div class="edu-card">
+          <span class="edu-badge">Diploma</span>
+          <div class="edu-degree">Diploma in Mechanical Technology</div>
+          <div class="edu-school"><i class="fas fa-university" style="color:var(--accent);margin-right:5px"></i>Khulna Polytechnic Institute</div>
+          <div class="edu-meta">Khulna, Bangladesh &nbsp;·&nbsp; Jan 2014 – Feb 2018</div>
+          <span class="edu-cgpa">CGPA: 3.38 / 4.00</span>
+        </div>
+        <div class="edu-card" style="background: linear-gradient(135deg, rgba(30,110,181,0.05), rgba(232,160,32,0.05)); border-color: rgba(30,110,181,0.2);">
+          <span class="edu-badge" style="background: rgba(232,160,32,0.12); color: #c07800;">Current</span>
+          <div class="edu-degree">Asst. Manager – IE &amp; Planning</div>
+          <div class="edu-school"><i class="fas fa-building" style="color:var(--gold);margin-right:5px"></i>Pran-RFL Group (WALKAR)</div>
+          <div class="edu-meta">Dhaka, Bangladesh &nbsp;·&nbsp; April 2025 – Present</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ── -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-head fade-in">
+      <span class="section-eyebrow">Work Experience</span>
+      <h2 class="section-title">Professional Journey</h2>
+      <div class="section-line"></div>
+      <p class="section-desc">Building expertise across Bangladesh's leading manufacturing conglomerates</p>
+    </div>
+    <div class="timeline">
+      <!-- Job 1 -->
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot" style="border-color: var(--gold);"></div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <div class="exp-title-wrap">
+              <div class="exp-role">Asst. Manager – IE &amp; Planning</div>
+              <div class="exp-company"><i class="fas fa-building" style="margin-right:5px"></i>Pran-RFL Group (WALKAR)</div>
+            </div>
+            <span class="exp-period exp-current">April 2025 – Present</span>
+          </div>
+          <div class="exp-location"><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</div>
+          <ul class="exp-points">
+            <li>Develop and execute production plans based on sales forecasts and operational demand, considering machine/line capacity and product priority.</li>
+            <li>Monitor materials flow and ensure timely availability to avoid production stoppage; follow-up supplier/outsource delivery schedules.</li>
+            <li>Oversee multi-site factory production planning and monitor execution against capacity and demand.</li>
+            <li>Calculate and analyze line/machine efficiency, OEE, NPT, and productivity metrics.</li>
+            <li>Develop daily category-wise business reports, providing insights on orders, production, stock, sales, and market demand.</li>
+            <li>Manage ERP-based processes including raw material requisitions, batch creation, and delivery tracking.</li>
+            <li>Monitor and analyze national stock levels to ensure optimized inventory and availability.</li>
+            <li>Supervise team members in executing daily planning and production follow-up activities.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Production Planning</span>
+            <span class="exp-tag">ERP Oracle</span>
+            <span class="exp-tag">OEE Analysis</span>
+            <span class="exp-tag">Inventory Management</span>
+            <span class="exp-tag">Multi-site Operations</span>
+            <span class="exp-tag">KPI Reporting</span>
+          </div>
+        </div>
+      </div>
+      <!-- Job 2 -->
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <div class="exp-title-wrap">
+              <div class="exp-role">Production Officer</div>
+              <div class="exp-company"><i class="fas fa-building" style="margin-right:5px"></i>AkijBashir Group (Jute Industries)</div>
+            </div>
+            <span class="exp-period">Aug 2023 – Mar 2025</span>
+          </div>
+          <div class="exp-location"><i class="fas fa-map-marker-alt"></i> Bangladesh &nbsp;·&nbsp; 1 Year 8 Months</div>
+          <ul class="exp-points">
+            <li>Planned, coordinated, and oversaw daily manufacturing operations to meet production schedules and targets.</li>
+            <li>Monitored equipment, materials, and labor utilization to maximize productivity and minimize downtime.</li>
+            <li>Analyzed production data, conducted trend analysis, correlation studies, and root cause analysis to identify process optimization opportunities.</li>
+            <li>Developed dynamic dashboards and visualizations for management insights; prepared monthly inventory and waste reports.</li>
+            <li>Ensured all products met quality standards; worked closely with QC teams to implement corrective and preventive actions.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Manufacturing Operations</span>
+            <span class="exp-tag">Data Analytics</span>
+            <span class="exp-tag">Power BI Dashboard</span>
+            <span class="exp-tag">Root Cause Analysis</span>
+            <span class="exp-tag">Quality Control</span>
+            <span class="exp-tag">Python</span>
+          </div>
+        </div>
+      </div>
+      <!-- Internships -->
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot" style="border-color: var(--gray-mid);"></div>
+        <div class="exp-card" style="opacity:0.9">
+          <div class="exp-header">
+            <div class="exp-title-wrap">
+              <div class="exp-role">Internship – LINNEX Bangladesh &amp; NEDL</div>
+              <div class="exp-company"><i class="fas fa-graduation-cap" style="margin-right:5px"></i>Bengal Group &amp; National Engineering Development Limited</div>
+            </div>
+            <span class="exp-period">2021 – 2023</span>
+          </div>
+          <ul class="exp-points">
+            <li><strong>LINNEX Bangladesh (Bengal Group)</strong> – 4-week internship covering manufacturing processes, assembly line operations, material management, quality control, and process optimization.</li>
+            <li><strong>NEDL (Gazipur)</strong> – 4-month internship with hands-on experience in SolidWorks and AutoCAD for engineering design projects.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">SolidWorks</span>
+            <span class="exp-tag">AutoCAD</span>
+            <span class="exp-tag">Manufacturing Processes</span>
+            <span class="exp-tag">Assembly Line</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-head fade-in">
+      <span class="section-eyebrow">Skills &amp; Expertise</span>
+      <h2 class="section-title">Technical Proficiency</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid" id="skillsGrid">
+      <div class="skill-category fade-in">
+        <div class="skill-cat-title"><div class="skill-cat-icon"><i class="fas fa-industry"></i></div>Industrial Engineering</div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Industrial Engineering (IE)</span><span class="skill-pct">92%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="92"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Lean Six Sigma</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="85"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">OEE / Efficiency Analysis</span><span class="skill-pct">90%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="90"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Line Balancing</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="88"></div></div></div>
+      </div>
+      <div class="skill-category fade-in">
+        <div class="skill-cat-title"><div class="skill-cat-icon"><i class="fas fa-calendar-alt"></i></div>Planning &amp; Operations</div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Production Planning</span><span class="skill-pct">95%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="95"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Forecasting &amp; Budgeting</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="88"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Inventory Management</span><span class="skill-pct">87%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="87"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">ERP Oracle</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="82"></div></div></div>
+      </div>
+      <div class="skill-category fade-in">
+        <div class="skill-cat-title"><div class="skill-cat-icon"><i class="fas fa-chart-bar"></i></div>Data &amp; Analytics</div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Power BI</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="88"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Excel (Advanced)</span><span class="skill-pct">95%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="95"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Data Analysis</span><span class="skill-pct">90%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="90"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Dashboard Development</span><span class="skill-pct">87%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="87"></div></div></div>
+      </div>
+      <div class="skill-category fade-in">
+        <div class="skill-cat-title"><div class="skill-cat-icon"><i class="fas fa-code"></i></div>Programming</div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Python (Pandas, Scikit-Learn)</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="82"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">SQL / MySQL</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="78"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Machine Learning (XGBoost)</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="75"></div></div></div>
+        <div class="skill-item"><div class="skill-row"><span class="skill-name">Computer Vision (OpenCV)</span><span class="skill-pct">72%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-w="72"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ── -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-head fade-in">
+      <span class="section-eyebrow">Projects</span>
+      <h2 class="section-title">Key Industrial Projects</h2>
+      <div class="section-line"></div>
+      <p class="section-desc">Real-world engineering solutions deployed in manufacturing environments</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card fade-in">
+        <div class="project-visual pv1">
+          <div class="project-visual-bg"></div>
+          <span class="project-visual-icon">🤖</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">AI Supported Belt Conveyor</div>
+          <p class="project-desc">Designed and developed an AI-powered belt conveyor system at DUET with UGC funding. Integrated computer vision for real-time color detection, product counting, and sorting with Raspberry Pi hardware control.</p>
+          <div class="project-tech">
+            <span class="tech-tag">OpenCV</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Raspberry Pi</span>
+            <span class="tech-tag">Computer Vision</span>
+            <span class="tech-tag">GPIO</span>
+          </div>
+          <div class="project-outcome"><strong>Outcome:</strong> Automated product classification and precise real-time counting on a physical conveyor prototype.</div>
+        </div>
+      </div>
+      <div class="project-card fade-in">
+        <div class="project-visual pv2">
+          <div class="project-visual-bg"></div>
+          <span class="project-visual-icon">⚖️</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">JutPro: Process Line Balancing System</div>
+          <p class="project-desc">Developed a real-time Excel-based line balancing solution for jute yarn manufacturing at AkijBashir Group. Calculates precise raw material needs to ensure JIT availability and minimize shortages.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Excel</span>
+            <span class="tech-tag">VLOOKUP</span>
+            <span class="tech-tag">Pivot Tables</span>
+            <span class="tech-tag">JIT</span>
+            <span class="tech-tag">Line Balancing</span>
+          </div>
+          <div class="project-outcome"><strong>Outcome:</strong> Reduced material shortage incidents and improved line efficiency through real-time monitoring.</div>
+        </div>
+      </div>
+      <div class="project-card fade-in">
+        <div class="project-visual pv3">
+          <div class="project-visual-bg"></div>
+          <span class="project-visual-icon">📊</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">Textile Predictive Modeling</div>
+          <p class="project-desc">Analyzed historical production data to identify trends and key parameters influencing efficiency at AkijBashir. Developed an XGBoost ML model for KAIZEN-based process improvement decisions.</p>
+          <div class="project-tech">
+            <span class="tech-tag">XGBoost</span>
+            <span class="tech-tag">Scikit-Learn</span>
+            <span class="tech-tag">Plotly</span>
+            <span class="tech-tag">Pandas</span>
+            <span class="tech-tag">Seaborn</span>
+          </div>
+          <div class="project-outcome"><strong>Outcome:</strong> Data-driven insights that supported KAIZEN improvement initiatives and process optimization decisions.</div>
+        </div>
+      </div>
+      <div class="project-card fade-in">
+        <div class="project-visual pv4">
+          <div class="project-visual-bg"></div>
+          <span class="project-visual-icon">📈</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">Production Dashboard &amp; KPI Analytics</div>
+          <p class="project-desc">Designed and deployed dynamic production dashboards at both WALKAR and AkijBashir Group. Tracks daily category-wise orders, production, stock, OEE, waste, and market demand for management decision-making.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Power BI</span>
+            <span class="tech-tag">Excel</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">ERP Oracle</span>
+            <span class="tech-tag">KPI</span>
+          </div>
+          <div class="project-outcome"><strong>Outcome:</strong> Enabled real-time production visibility across multi-site operations, reducing reporting time significantly.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── RESEARCH ── -->
+<section id="research">
+  <div class="section-inner">
+    <div class="section-head fade-in">
+      <span class="section-eyebrow">Research &amp; Publications</span>
+      <h2 class="section-title">Academic Contributions</h2>
+      <div class="section-line"></div>
+      <p class="section-desc" style="color:rgba(255,255,255,0.5)">Peer-reviewed research across materials science and manufacturing engineering</p>
+    </div>
+    <div class="research-grid">
+      <div class="research-card fade-in">
+        <span class="research-type"><i class="fas fa-book-open"></i> Journal Publication</span>
+        <div class="research-title">Synthesis and Characterization of Novel Hybrid Composites Using Nanofiller-Nanofibrous Coating for Industrial Applications</div>
+        <div class="research-journal">Engineering Research Journal</div>
+        <p class="research-desc">Research on innovative hybrid composite materials combining nanofillers and nanofibrous coatings, investigating their structural properties and industrial application potential.</p>
+      </div>
+      <div class="research-card fade-in">
+        <span class="research-type"><i class="fas fa-book-open"></i> Journal Publication</span>
+        <div class="research-title">Bandgap Formation in Graphene Doped with BN, TiO₂, Al₂O₃ and ZnO by Sintering Process</div>
+        <div class="research-journal">Results in Chemistry</div>
+        <p class="research-desc">Investigated electronic bandgap formation in graphene through doping with various metal oxide and boron nitride compounds via the sintering process, contributing to advanced materials research.</p>
+      </div>
+      <div class="research-card fade-in">
+        <span class="research-type" style="background:rgba(232,160,32,0.15);color:var(--gold)"><i class="fas fa-graduation-cap"></i> Thesis</span>
+        <div class="research-title">Optimization of Cutting Condition in Turning of Ti-64 and Validation Using DEFORM 3D Simulation</div>
+        <div class="research-journal">Bachelor's Thesis – DUET, Gazipur</div>
+        <p class="research-desc">Investigated optimal cutting parameters for machining Ti-6Al-4V (Ti-64) titanium alloy. Results validated using DEFORM 3D finite element simulation for cutting force and temperature prediction.</p>
+        <p class="research-supervisor"><i class="fas fa-user-tie" style="margin-right:5px;color:var(--gold)"></i>Supervisor: Mr. Shaim Mahmud · +8801929002532</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CERTIFICATIONS ── -->
+<section id="certifications">
+  <div class="section-inner">
+    <div class="section-head fade-in">
+      <span class="section-eyebrow">Certifications</span>
+      <h2 class="section-title">Professional Credentials</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card fade-in">
+        <div class="cert-icon ci-blue"><i class="fas fa-truck"></i></div>
+        <div class="cert-body">
+          <div class="cert-name">Supply Chain Logistics</div>
+          <div class="cert-org">Rutgers University, New Jersey</div>
+          <p class="cert-desc">Logistics network design, inventory management, transportation planning, and the role of technology in supply chain optimization.</p>
+        </div>
+      </div>
+      <div class="cert-card fade-in">
+        <div class="cert-icon ci-purple"><i class="fas fa-chart-pie"></i></div>
+        <div class="cert-body">
+          <div class="cert-name">Data Analytics Virtual Internship</div>
+          <div class="cert-org">KPMG</div>
+          <p class="cert-desc">Customer targeting with Data, Analytics &amp; Modeling team; data quality assessment and communicating findings through visual dashboards.</p>
+        </div>
+      </div>
+      <div class="cert-card fade-in">
+        <div class="cert-icon ci-green"><i class="fab fa-google"></i></div>
+        <div class="cert-body">
+          <div class="cert-name">Prepare Data for Exploration</div>
+          <div class="cert-org">Google</div>
+          <p class="cert-desc">Data collection decision factors, biased vs. unbiased data, database structure and components, and data organization best practices.</p>
+        </div>
+      </div>
+      <div class="cert-card fade-in">
+        <div class="cert-icon ci-orange"><i class="fas fa-robot"></i></div>
+        <div class="cert-body">
+          <div class="cert-name">Python for Machine Learning</div>
+          <div class="cert-org">Code Warriors</div>
+          <p class="cert-desc">Foundations in ML with NumPy, Pandas &amp; Matplotlib; data preprocessing, exploratory data analysis, and visual representation of ML models.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-head fade-in">
+      <span class="section-eyebrow">Get In Touch</span>
+      <h2 class="section-title">Let's Connect</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info fade-in">
+        <h3>Open to Opportunities</h3>
+        <p>I'm always open to discussing new opportunities, industrial collaborations, research partnerships, or just connecting with fellow engineers. Feel free to reach out!</p>
+        <ul class="contact-links">
+          <li><a href="mailto:mdbaizid26@gmail.com"><i class="fas fa-envelope"></i> mdbaizid26@gmail.com</a></li>
+          <li><a href="tel:+8801404800697"><i class="fas fa-phone"></i> +880 1404-800697</a></li>
+          <li><a href="tel:+8801723968947"><i class="fas fa-phone-alt"></i> +880 1723-968947</a></li>
+          <li><a href="https://linkedin.com/in/baizid19/" target="_blank"><i class="fab fa-linkedin-in"></i> linkedin.com/in/baizid19</a></li>
+          <li><a href="https://github.com/baizid19/" target="_blank"><i class="fab fa-github"></i> github.com/baizid19</a></li>
+          <li><a href="https://sites.google.com/view/baizid/" target="_blank"><i class="fas fa-globe"></i> Google Site Portfolio</a></li>
+          <li><a href="#"><i class="fas fa-map-marker-alt"></i> Narsingdi, Dhaka, Bangladesh</a></li>
+        </ul>
+      </div>
+      <div class="contact-form fade-in">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Your first name">
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Your last name">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="femail">Email Address</label>
+          <input type="email" id="femail" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label for="fsubject">Subject</label>
+          <input type="text" id="fsubject" placeholder="What's this about?">
+        </div>
+        <div class="form-group">
+          <label for="fmsg">Message</label>
+          <textarea id="fmsg" rows="5" placeholder="Tell me about your project or opportunity..."></textarea>
+        </div>
+        <button class="form-submit-btn" onclick="handleSubmit()">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-note">
+          Or email directly at 
+          <a href="mailto:mdbaizid26@gmail.com" style="color:var(--accent)">mdbaizid26@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-name">Md. Baizid Molla</div>
+    <div class="footer-role">Asst. Manager (IE &amp; Planning) · Pran-RFL Group (WALKAR) · Dhaka, Bangladesh</div>
+    <div class="footer-socials">
+      <a href="mailto:mdbaizid26@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://linkedin.com/in/baizid19/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://github.com/baizid19/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://sites.google.com/view/baizid/" target="_blank" aria-label="Google Site"><i class="fas fa-globe"></i></a>
+    </div>
+    <hr class="footer-divider">
+    <p class="footer-copy">&copy; 2025 Md. Baizid Molla · "Transforming Manufacturing Through Planning, Analytics &amp; Industrial Engineering"</p>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-top" id="backTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script>
+// Hamburger menu
+document.getElementById('hamburger').onclick = () => document.getElementById('mobileMenu').classList.add('open');
+document.getElementById('mobileClose').onclick = () => document.getElementById('mobileMenu').classList.remove('open');
+function closeMobile() { document.getElementById('mobileMenu').classList.remove('open'); }
+
+// Back to top visibility
+window.addEventListener('scroll', () => {
+  const bt = document.getElementById('backTop');
+  bt.classList.toggle('visible', window.scrollY > 400);
+});
+
+// Intersection Observer for fade-in
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Skill bar animation
+const skillObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+        bar.style.width = bar.dataset.w + '%';
+      });
+    }
+  });
+}, { threshold: 0.3 });
+document.querySelectorAll('.skill-category').forEach(el => skillObserver.observe(el));
+
+// Animated counters
+function animateCounter(el, target, duration = 1800) {
+  let start = 0;
+  const step = target / (duration / 16);
+  const timer = setInterval(() => {
+    start += step;
+    if (start >= target) { el.textContent = target + '+'; clearInterval(timer); return; }
+    el.textContent = Math.floor(start) + '+';
+  }, 16);
+}
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.stat-num').forEach(num => {
+        animateCounter(num, parseInt(num.dataset.target));
+      });
+      counterObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+const statsBar = document.querySelector('.stats-bar');
+if (statsBar) counterObserver.observe(statsBar);
+
+// Stagger fade-in delays
+document.querySelectorAll('.projects-grid .project-card, .skills-grid .skill-category, .certs-grid .cert-card, .research-grid .research-card').forEach((el, i) => {
+  el.style.transitionDelay = (i * 0.08) + 's';
+});
+
+// Form submit
+function handleSubmit() {
+  const name = document.getElementById('fname').value;
+  const email = document.getElementById('femail').value;
+  const msg = document.getElementById('fmsg').value;
+  if (!name || !email || !msg) { alert('Please fill in all required fields.'); return; }
+  const subject = encodeURIComponent(document.getElementById('fsubject').value || 'Portfolio Contact');
+  const body = encodeURIComponent(`Hello Baizid,\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${msg}`);
+  window.open(`mailto:mdbaizid26@gmail.com?subject=${subject}&body=${body}`);
+}
+
+// Active nav link on scroll
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+  navLinks.forEach(a => {
+    a.style.color = a.getAttribute('href') === '#' + current ? 'var(--accent-bright)' : '';
+  });
+});
+</script>
+</body>
+</html>
